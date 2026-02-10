@@ -18,6 +18,6 @@ The tasks are created for learning and practicing different testing tools and fr
   Simple unit test examples using unittest and pytest. 
 
 - `my_database_practice`  
-  SQL command exercises and test cases for practice.
+  SQL commands exercises and test cases for practice.
 
 Each folder contains separate tasks with test examples.
