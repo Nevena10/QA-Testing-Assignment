@@ -15,6 +15,9 @@ The tasks are created for learning and practicing different testing tools and fr
   UI test automation using Selenium and Pytest.
 
 - `unit_test_practice`  
-  Simple unit test examples using unittest and pytest.
+  Simple unit test examples using unittest and pytest. 
+
+- `my_database_practice`  
+  SQL command exercises and test cases for practice.
 
 Each folder contains separate tasks with test examples.
