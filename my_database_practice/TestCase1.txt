@@ -1,0 +1,28 @@
+Test Case1
+Title: Display all students
+Database: skola
+Table: ucenici
+
+Description:
+Verify that the ucenici table returns all students with correct data.
+
+Steps:
+1. Open MySQL
+2. Select the skola database SQL: USE skola;
+3. Execute the query SQL: SELECT * FROM ucenici;
+
+Expected Result:
+- 3 students are displayed
+- The following data is returned:
+  Marko | Markovic | 2005
+  Petar | Petrovic | 2006
+  Ivana | Ivanovic | 2007
+- No NULL values are present
+
+Actual Result:
+  Marko | Markovic | 2005
+  Petar | Petrovic | 2006
+  Ivana | Ivanovic | 2007
+
+Status:
+PASS 

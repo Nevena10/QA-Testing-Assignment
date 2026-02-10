@@ -1,0 +1,23 @@
+Test Case2
+Title: Display students born after 2005
+Database: skola
+Table: ucenici
+
+Description:
+Verify that the query returns only students born after the year 2005.
+
+Steps:
+1. Execute the SQL query: SELECT * FROM ucenici WHERE godina_rodjenja > 2005;
+
+Expected Result:
+- 2 students are displayed:
+  Petar | Petrovic | 2006
+  Ivana | Ivanovic | 2007
+- Student Marko is not included in the result
+
+Actual Result:
+  Petar | Petrovic | 2006
+  Ivana | Ivanovic | 2007
+
+Status:
+PASS 
